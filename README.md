@@ -5,11 +5,12 @@ processing library for PHP. This package implements Paystack support for Omnipay
 
 Requires PHP 7.2 or later. The test suite runs on PHP 7.2–8.5.
 
-In production, use a supported PHP release that includes the 19 Nov 2026 security fixes (seven
-critical flaws in PHP-FPM, sessions and the engine, on top of October's remote code execution fixes):
-**8.2.36, 8.3.37, 8.4.28, 8.5.13 or later** ([php.net news archive](https://www.php.net/archive/2026.php)).
-The October releases (8.2.35, 8.3.36, 8.4.27, 8.5.12) do not include these fixes. PHP 8.1 and older
-no longer receive security fixes, and PHP 8.2 reaches end of life on 31 Dec 2026.
+In production, use a supported PHP release that includes the 17 Dec 2026 security fixes (five critical
+flaws in the Apache module, MySQL and shell escaping, and the OPcache JIT, on top of the October and
+November fixes): **8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1 or later**
+([php.net announcement](https://www.php.net/archive/2026.php#2026-12-17-1)).
+The November releases (8.2.36, 8.3.37, 8.4.28, 8.5.13) and 8.6.0 do not include these fixes. PHP 8.1 and
+older no longer receive security fixes, and PHP 8.2 reaches end of life on 31 Dec 2026.
 
 ## Install
 
